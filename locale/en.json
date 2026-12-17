@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Account balance",
+    "description": "Shows the signed-in DeepSeek account's recharge and bonus balance above the sidebar account menu. While the window is visible, the total refreshes every 30 seconds and also refreshes immediately when you click it, open Settings, or return to the window. A failed refresh keeps the last amount marked as stale. On the collapsed rail the balance becomes a wallet icon whose tooltip appears on hover or keyboard focus; Windows native-titlebar layouts hide the whole sidebar footer while collapsed, matching the account menu. Requires a DeepSeek account sign-in; API-key-only setups show “Not signed in”, and clicking then opens sign-in. Uses the existing account wallet service and adds no model requests."
+  }
+}
