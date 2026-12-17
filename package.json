@@ -1,0 +1,56 @@
+{
+  "name": "dsh-sidebar-account-balance",
+  "version": "1.0.0",
+  "description": "Show the signed-in DeepSeek account balance above the sidebar account menu.",
+  "type": "module",
+  "license": "MIT",
+  "author": "jacktdw0017",
+  "homepage": "https://github.com/jacktdw0017/dsh-sidebar-account-balance#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jacktdw0017/dsh-sidebar-account-balance.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jacktdw0017/dsh-sidebar-account-balance/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "account-balance",
+    "sidebar"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-remote-access",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}
